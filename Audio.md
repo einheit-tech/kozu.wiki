@@ -1,0 +1,1 @@
+Sfx: Wind noises e.g. https://youtu.be/a9VLbKrsuro?t=10 and other atmospheric noises.
